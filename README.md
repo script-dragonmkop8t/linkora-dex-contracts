@@ -187,6 +187,10 @@ npm run cancel-all              # Cancel all orders
 
 MIT License - see [LICENSE](./LICENSE) for details
 
+## Contact Me  
+
+📫 Reach out on [LinkedIn](https://www.linkedin.com/in/yuri-kachanyuk/) or [Email](mailto:wku@ukr.net)  or [Telegram](https://t.me/trimbler)  
+
 ## Support
 
 - Technical documentation in `docs/` folder
